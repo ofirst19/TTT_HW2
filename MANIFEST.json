@@ -1,0 +1,20 @@
+{
+ "_comment": "DO NOT EDIT. SHA-256 of the original DO-NOT-EDIT files of the HW2 kit (CRLF line ends read as LF), written by the course staff. The kit's tools warn when one of your files differs from it; the grader always uses the original files.",
+ "kit_version": "1.1",
+ "hash": "sha256, CRLF read as LF",
+ "files": {
+  "check_submission.py": "5db04cbff028cf75e1fdad4c4c1fce02c7fd5a4cbf823d7a7d2a9b99f7c7af96",
+  "gen_hw2.py": "e9a1c977f4378ebb704481f4dc7eeafeeae1a30af6bd8cf08623cf4c833a4f78",
+  "hw2_core.py": "de58a946a218973a3b5b6104962916f087cab8e70314ba7a167aa6734fc8e5de",
+  "planners/__init__.py": "3094a5ceae81eed9f02c25c152b317c522a08a526618e5c2e2a6a6856f7246c6",
+  "planners/prm.py": "2173a35bdf4ce1bd817e4a3365167f1b184e62ef6abfc31f498c70ac0d79974c",
+  "planners/rrt.py": "2ce93617933fe90c30fac85c5bd95b7b207a88a632602f634a466d59b8fc7677",
+  "planners/rrtstar.py": "90c9cb08a65bd7ce277e6ad93fc950176cccfbcb4d9f44087d128817c4187fe7",
+  "plots.py": "fefb2fbf01b95c79331390d5c727e721726cddb4fa719a694b9301bb785b2761",
+  "robots/__init__.py": "8281b3433ce181aaeb028ea41ce133e03659ba58dbf1142f9c763d15b65ba0a9",
+  "robots/arm.py": "44ae161e906af49780f31244c0404dfb7092b8a1f3775faa3da1d194d281aad5",
+  "robots/dot.py": "ead1abcb74a215f14c771d501bf0290b4c05055418e1f3fd3e507957da665698",
+  "robots/geometry.py": "feba8fc451d350c886fce81ace0d6016aa6a4d4990acd14d933afd636fc01230",
+  "run_exercise.py": "7ff7be7c27f027b1cb692c4f263530aeae940a3148a693e9cbf9e1e44b956014"
+ }
+}

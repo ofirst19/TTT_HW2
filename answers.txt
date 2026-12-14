@@ -1,0 +1,53 @@
+# HW2 answers (236767). One line per key: KEY: text. Lines that start with # are comments.
+# Each answer is on its own line (at most 1000 characters); every key appears exactly once.
+# Write - for an item you skip; a blank answer earns 0.
+#
+# Numbers (graded by the script): a number alone, e.g. "Ex1.n90: 1234" or "Ex2.gamma_hat: 1.05".
+# Predictions: the sentence that goes with your sketch, written BEFORE you run. It is required
+#   but not graded for being right. If an exercise's prediction is blank, both of its written
+#   answers earn 0. Keep it as you wrote it.
+# Mechanism and exercise question (graded by the TA): at most four sentences each, unless the
+#   exercise says otherwise.
+#
+# After the deadline, two of your four exercises are drawn at random among those with a
+# non-blank prediction and at least one non-blank written answer; the TA grades both written
+# answers of each drawn exercise, and every other non-blank written answer earns its points
+# times the fraction of the possible points the drawn answers earned (see the handout, Sec. 1).
+# check_submission.py checks this file; a zip that fails it is not graded (0 points).
+
+# Ex1, step 1 (the bound for your width w): L, rho, m, sigma, and n90
+Ex1.L: -
+Ex1.rho: -
+Ex1.m: -
+Ex1.sigma: -
+Ex1.n90: -
+# Ex1, step 2: where you expect the curve to cross 0.9, and why (one sentence)
+Ex1.prediction: -
+# Ex1, step 4: which steps of the proof cost the most samples, and why
+Ex1.mechanism: -
+# Ex1, step 5: the variant with s and g moved
+Ex1.question: -
+
+# Ex2, step 1: how each of the two curves changes as n grows, and why (one sentence per plot)
+Ex2.prediction: -
+# Ex2, step 3: gamma-hat (d = 2), and the expected number of neighbours at gamma-hat
+Ex2.gamma_hat: -
+Ex2.degree: -
+# Ex2, step 4: how the curves of each plot differ, and how the two plots are related
+Ex2.mechanism: -
+# Ex2, step 5 (a) and (c): your guess for d = 3, and the comparison with your run
+Ex2.question: -
+
+# Ex3, step 1: for each extend rule, more or fewer checks with p_bias = 0.2, and why
+Ex3.prediction: -
+# Ex3, step 3: why E1 with p_bias = 0.2 needs more checks on your query
+Ex3.mechanism: -
+# Ex3, step 4: the wider gap
+Ex3.question: -
+
+# Ex4, step 1: why you expect each curve to have its shape (one sentence)
+Ex4.prediction: -
+# Ex4, step 3: why RRT stays above c* while RRT* keeps falling
+Ex4.mechanism: -
+# Ex4, step 4: the radius condition, the infimum of gamma', and the radius at |V| = 20,000
+Ex4.question: -

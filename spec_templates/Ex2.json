@@ -1,0 +1,19 @@
+{
+ "_help": "Ex2, step 2. Copy this file to specs/Ex2.json and replace every FILL. The other fields are fixed by the exercise.",
+ "exercise": "Ex2",
+ "part": "main",
+ "robot": "dot2",
+ "obstacles": [],
+ "start": [0.2, 0.5],
+ "goal": [0.8, 0.5],
+ "planners": [
+  {"name": "prm",
+   "n": "FILL",
+   "_n": "a list of the sample counts of step 2",
+   "gamma": "FILL",
+   "_gamma": "the values of gamma in r_n = gamma n^(-1/d): a list, or {\"from\": a, \"to\": b, \"step\": h}",
+   "r_st": "log",
+   "_r_st": "s and g connect to the samples within (ln n)^(1/(d-1)) n^(-1/d)"}
+ ],
+ "seeds": {"offset": "FILL", "count": 40}
+}

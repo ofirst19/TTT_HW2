@@ -1,0 +1,24 @@
+{
+ "_help": "Ex3, step 2. Copy this file to specs/Ex3.json and replace every FILL. A list in extend or p_bias gives one variant per value (both lists: all four combinations). The other fields are fixed by the exercise.",
+ "exercise": "Ex3",
+ "part": "main",
+ "robot": "arm4",
+ "obstacles": [[80, 100, 80, 220], [200, 220, 80, 220], [80, 220, 200, 220], [80, 130, 80, 100], [170, 220, 80, 100]],
+ "_obstacles": "the room: boxes [x0, x1, y0, y1], open sets",
+ "start": [0.78, -0.78, 0.0, 0.0],
+ "goal": "FILL",
+ "_goal": "your goal configuration q_g (gen_hw2.py), four numbers",
+ "planners": [
+  {"name": "rrt",
+   "extend": "FILL",
+   "_extend": "\"E1\", \"E2\", or a list of both",
+   "p_bias": "FILL",
+   "_p_bias": "a number, or a list of the goal biases of step 2",
+   "eta": "FILL",
+   "_eta": "the E2 step length (rad)",
+   "stop": "goal",
+   "max_checks": 400000,
+   "_stop": "stop at the first solution, or after 400,000 configuration checks"}
+ ],
+ "seeds": {"offset": "FILL", "count": 40}
+}

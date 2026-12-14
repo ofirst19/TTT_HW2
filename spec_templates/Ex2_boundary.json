@@ -1,0 +1,16 @@
+{
+ "_help": "Ex2, step 5(b): the same runs in the free unit cube. Copy this file to specs/Ex2_boundary.json and replace every FILL.",
+ "exercise": "Ex2",
+ "part": "boundary",
+ "robot": "dot3",
+ "obstacles": [],
+ "start": [0.2, 0.5, 0.5],
+ "goal": [0.8, 0.5, 0.5],
+ "planners": [
+  {"name": "prm",
+   "n": "FILL",
+   "gamma": "FILL",
+   "r_st": "log"}
+ ],
+ "seeds": {"offset": "FILL", "count": 40}
+}

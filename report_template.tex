@@ -1,0 +1,91 @@
+% HW2 report template (236767, Winter 2026-27): Sampling-based Motion Planning (kit 1.0).
+% The report is in English and typed in LaTeX with this template. It holds, in this order:
+% the AI-use box, and one section per exercise, Ex1 to Ex4, with the prediction sketch the
+% exercise asks for (a photo of a hand sketch is fine) and the figures that plots.py draws.
+% Your written answers go into answers.txt, NOT into this report; Part C goes into neither.
+%
+% Figures: run, in the kit folder,
+%   python HW2.py --ids ID1 ID2       (runs specs/ and writes results.json)
+%   python plots.py                   (writes figs/Ex1.pdf, Ex2_d2.pdf, Ex2_d3.pdf, Ex3.pdf, Ex4.pdf)
+% Sketches: put your photos or drawings in sketches/ as Ex1.jpg (or .png or .pdf), Ex2.jpg, Ex4.jpg.
+% \kitfig{name} and \sketch{name} include the file when it exists, and otherwise print a box
+% that says how to make it.
+\documentclass[11pt]{article}
+\usepackage[a4paper, margin=2cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath, amssymb}
+\usepackage{graphicx}
+\usepackage[colorlinks=true, linkcolor=blue, urlcolor=blue]{hyperref}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.4ex plus 0.3ex}
+\newcommand{\code}[1]{\texttt{#1}}
+\newcommand{\missing}[2]{\fbox{\parbox{0.9\linewidth}{\raggedright\footnotesize\texttt{#1} not found; #2}}}
+% \kitfig{Ex1}: figs/Ex1.pdf (or .png) of plots.py
+\newcommand{\kitfig}[1]{%
+  \IfFileExists{figs/#1.pdf}{\includegraphics[width=\linewidth,height=7cm,keepaspectratio]{figs/#1.pdf}}{%
+  \IfFileExists{figs/#1.png}{\includegraphics[width=\linewidth,height=7cm,keepaspectratio]{figs/#1.png}}{%
+  \missing{figs/#1.pdf}{make it with \texttt{python plots.py}}}}}
+% \sketch{Ex1}: sketches/Ex1.jpg, .png or .pdf
+\newcommand{\sketch}[1]{%
+  \IfFileExists{sketches/#1.jpg}{\includegraphics[width=0.6\linewidth,height=6cm,keepaspectratio]{sketches/#1.jpg}}{%
+  \IfFileExists{sketches/#1.png}{\includegraphics[width=0.6\linewidth,height=6cm,keepaspectratio]{sketches/#1.png}}{%
+  \IfFileExists{sketches/#1.pdf}{\includegraphics[width=0.6\linewidth,height=6cm,keepaspectratio]{sketches/#1.pdf}}{%
+  \missing{sketches/#1.jpg}{put the photo of your prediction sketch there}}}}}
+
+\title{HW2: Sampling-based Motion Planning}
+\author{ID1, ID2}   % your IDs (no names)
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{center}
+\fbox{\begin{minipage}{0.9\textwidth}
+\textbf{AI-use box} (at most five lines):
+(i)~the tools you used: \ldots;
+(ii)~the items you used them on: \ldots;
+(iii)~one thing a tool got wrong that you caught (or ``none found''): \ldots
+\end{minipage}}
+\end{center}
+
+\section*{Ex1. The narrow-passage bound against reality}
+Corridor width $w = \ldots$ (\code{gen\_hw2.py}).
+
+\textbf{Prediction sketch (step 2).} Drawn before any run.
+
+\sketch{Ex1}
+
+\textbf{Figure (steps 3 and 6).}
+
+\kitfig{Ex1}
+
+\section*{Ex2. The critical connection radius}
+\textbf{Prediction sketches (step 1), (a) success rate and (b) largest-component share.} Drawn before any run.
+
+\sketch{Ex2}
+
+\textbf{Figures (step 2, $d = 2$; step 5, $d = 3$).}
+
+\kitfig{Ex2_d2}
+
+\kitfig{Ex2_d3}
+
+\section*{Ex3. Goal bias under the two extend rules}
+Goal configuration $q_g = (\ldots)$ (\code{gen\_hw2.py}). Your map of step 5 in one sentence: \ldots
+
+\textbf{Figure (steps 2 and 5).}
+
+\kitfig{Ex3}
+
+\section*{Ex4. RRT is not asymptotically optimal; RRT* is}
+\textbf{Prediction sketch (step 1).} Drawn before any run.
+
+\sketch{Ex4}
+
+\textbf{Figure (steps 2 and 5).}
+
+\kitfig{Ex4}
+
+\end{document}
