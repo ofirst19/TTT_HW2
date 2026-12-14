@@ -1,0 +1,20 @@
+{
+  "_help": "Ex1, step 6(b). Copy this file to specs/Ex1_boundary.json and replace every FILL. Only r differs from specs/Ex1.json, and n is the single value N = n90 of step 1.",
+  "exercise": "Ex1",
+  "part": "boundary",
+  "robot": "dot2",
+  "obstacles": {"corridor": 0.08},
+  "start": [0.5, 0.25],
+  "goal": [0.5, 0.75],
+  "planners": [
+    {
+      "name": "prm",
+      "n": [2777],
+      "_n": "[N], with N = n90 of step 1",
+      "r": 0.02,
+      "_r": "your radius r < 3 rho / 2, a number",
+      "r_st": "r"
+    }
+  ],
+  "seeds": {"offset": 140000, "count": 40}
+}

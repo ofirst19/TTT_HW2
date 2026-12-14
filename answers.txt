@@ -16,27 +16,40 @@
 # check_submission.py checks this file; a zip that fails it is not graded (0 points).
 
 # Ex1, step 1 (the bound for your width w): L, rho, m, sigma, and n90
-Ex1.L: -
-Ex1.rho: -
-Ex1.m: -
-Ex1.sigma: -
-Ex1.n90: -
+Ex1.L: - 0.5
+Ex1.rho: - 0.04
+Ex1.m: - 25
+Ex1.sigma: - 1.2427186
+Ex1.n90: - 2777
 # Ex1, step 2: where you expect the curve to cross 0.9, and why (one sentence)
-Ex1.prediction: -
+Ex1.prediction: - I expect the success rate to reach 90% before n90, since the theoretical bound is conservative and requires more samples than the PRM typically needs in practice.
 # Ex1, step 4: which steps of the proof cost the most samples, and why
-Ex1.mechanism: -
+Ex1.mechanism: - The theoretical bound is conservative because it assumes we need at least one sample in each of the 25 balls of radius ρ/2.
+                This guarantees that consecutive samples can be connected with r = 3ρ/2, but PRM can still find a path even if some balls are empty.
+                Also, the union bound makes the failure probability larger than it actually is.
+                That's why we reached 90% success with much fewer samples than n90.
 # Ex1, step 5: the variant with s and g moved
-Ex1.question: -
+Ex1.question: - L increases from 0.5 to 0.9, so m increases from 25 to 45.
+                Since the corridor and free space stay the same, rho and sigma do not change.
+                The theoretical n90 increases from 2777 to 3073 (about 10.7%).
+                I expect the empirical n90 to increase but not by much, since the path is longer, but the narrow corridor is still the main difficulty and its width hasn't changed.
 
 # Ex2, step 1: how each of the two curves changes as n grows, and why (one sentence per plot)
-Ex2.prediction: -
+Ex2.prediction: - Plot 1 – Success rate: As n increases, I expect the success rate to get closer to 0 for gamma values below the critical value, and closer to 1 for values above it, as predicted by the theorem.
+                  Plot 2 – Largest connected component: As n increases, I expect the curves to remain relatively close to each other, because the expected number of neighbors depends on gamma rather than n.
 # Ex2, step 3: gamma-hat (d = 2), and the expected number of neighbours at gamma-hat
-Ex2.gamma_hat: -
-Ex2.degree: -
+Ex2.gamma_hat: - 1.196
+Ex2.degree: - 4.49
 # Ex2, step 4: how the curves of each plot differ, and how the two plots are related
-Ex2.mechanism: -
+Ex2.mechanism: - In the success rate plot, the transition from failure to success becomes sharper as n increases, and the curves approach a critical gamma around 1.2.
+                In the largest component plot, the three curves are much closer to each other and change more smoothly, since the expected number of neighbors depends on gamma rather than n.
+                For small gamma, the roadmap has many small connected components, while increasing gamma allows them to join into a large component.
+                This explains the connection between the plots: as the largest component grows, the start and goal become more likely to belong to the same component, causing the success rate to increase.
+
 # Ex2, step 5 (a) and (c): your guess for d = 3, and the comparison with your run
-Ex2.question: -
+Ex2.question: - (a): Assuming the expected number of neighbors at the threshold is the same in both dimensions, we get (4/3)*pi*gamma_3^3 = pi*gamma_2^2. Therefore, gamma_3 = (3*gamma_2^2/4)^(1/3) = 1.024.
+                (c): The measured gamma in 3D is 0.876, which is lower than our predicted value of 1.024.
+                This means the expected number of neighbors at the threshold is not the same in both dimensions: we got about 2.82 in 3D compared to 4.49 in 2D.
 
 # Ex3, step 1: for each extend rule, more or fewer checks with p_bias = 0.2, and why
 Ex3.prediction: -

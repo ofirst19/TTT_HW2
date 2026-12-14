@@ -1,0 +1,21 @@
+{
+ "_help": "Ex1, step 3. Copy this file to specs/Ex1.json and replace every FILL. The other fields are fixed by the exercise. Keys that start with _ are comments.",
+ "exercise": "Ex1",
+ "part": "main",
+ "robot": "dot2",
+ "obstacles": {"corridor": 0.08},
+ "_obstacles": "your corridor width w (python gen_hw2.py --ids ID1 ID2)",
+ "start": [0.5, 0.25],
+ "goal": [0.5, 0.75],
+ "planners": [
+  {"name": "prm",
+   "n": [174, 232, 348, 463, 556, 695, 926, 1389, 2777],
+   "_n": "a list of sample counts: ceil(n90 / k) for k = 16, 12, 8, 6, 5, 4, 3, 2, 1, in this order",
+   "r": 0.06,
+   "_r": "the connection radius of step 3, a number",
+   "r_st": "r",
+   "_r_st": "s and g connect to the samples within the same radius r"}
+ ],
+ "seeds": {"offset": 140000, "count": 40},
+ "_seeds": "offset: your seed offset (gen_hw2.py); count: the number of seeds per value of n"
+}
