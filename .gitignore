@@ -3,3 +3,11 @@ __pycache__/
 *.pyc
 .idea/
 .vscode/
+
+# Private submission files contain the pair's IDs.
+/results.json
+/report.pdf
+/report.aux
+/report.log
+/report.out
+/HW2_[0-9]*.zip

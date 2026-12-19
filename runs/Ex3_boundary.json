@@ -1,0 +1,734 @@
+{
+ "digest": "01c03ae258591a46de1c1b8aa696cc240abf55bde36eba3b5602de9c0187c7a5",
+ "spec": {
+  "exercise": "Ex3",
+  "part": "boundary",
+  "robot": "arm4",
+  "obstacles": [
+   [
+    80.0,
+    100.0,
+    80.0,
+    220.0
+   ],
+   [
+    80.0,
+    220.0,
+    200.0,
+    220.0
+   ],
+   [
+    80.0,
+    130.0,
+    80.0,
+    100.0
+   ]
+  ],
+  "start": [
+   0.78,
+   -0.78,
+   0.0,
+   0.0
+  ],
+  "goal": [
+   0.33,
+   0.17,
+   0.47,
+   1.45
+  ],
+  "planners": [
+   {
+    "name": "rrt",
+    "extend": [
+     "E1"
+    ],
+    "p_bias": [
+     0.05,
+     0.2
+    ],
+    "eta": 0.5,
+    "stop": "goal",
+    "max_checks": 400000
+   }
+  ],
+  "seeds": {
+   "offset": 140000,
+   "count": 40
+  }
+ },
+ "variants": [
+  {
+   "label": "RRT E1 p_bias=0.05",
+   "planner": {
+    "name": "rrt",
+    "extend": "E1",
+    "p_bias": 0.05,
+    "eta": 0.5,
+    "stop": "goal",
+    "max_checks": 400000
+   },
+   "runs": [
+    {
+     "seed": 140000,
+     "ok": true,
+     "checks": 42,
+     "iterations": 4,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140001,
+     "ok": true,
+     "checks": 75,
+     "iterations": 30,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140002,
+     "ok": true,
+     "checks": 79,
+     "iterations": 34,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140003,
+     "ok": true,
+     "checks": 94,
+     "iterations": 16,
+     "vertices": 3,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140004,
+     "ok": true,
+     "checks": 41,
+     "iterations": 3,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140005,
+     "ok": true,
+     "checks": 109,
+     "iterations": 29,
+     "vertices": 3,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140006,
+     "ok": true,
+     "checks": 55,
+     "iterations": 17,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140007,
+     "ok": true,
+     "checks": 74,
+     "iterations": 36,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140008,
+     "ok": true,
+     "checks": 43,
+     "iterations": 5,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140009,
+     "ok": true,
+     "checks": 46,
+     "iterations": 8,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140010,
+     "ok": true,
+     "checks": 44,
+     "iterations": 6,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140011,
+     "ok": true,
+     "checks": 40,
+     "iterations": 2,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140012,
+     "ok": true,
+     "checks": 69,
+     "iterations": 21,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140013,
+     "ok": true,
+     "checks": 74,
+     "iterations": 36,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140014,
+     "ok": true,
+     "checks": 44,
+     "iterations": 6,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140015,
+     "ok": true,
+     "checks": 75,
+     "iterations": 18,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140016,
+     "ok": true,
+     "checks": 230,
+     "iterations": 96,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140017,
+     "ok": true,
+     "checks": 90,
+     "iterations": 23,
+     "vertices": 3,
+     "cost": 2.5953062625136405
+    },
+    {
+     "seed": 140018,
+     "ok": true,
+     "checks": 83,
+     "iterations": 18,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140019,
+     "ok": true,
+     "checks": 45,
+     "iterations": 7,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140020,
+     "ok": true,
+     "checks": 116,
+     "iterations": 37,
+     "vertices": 3,
+     "cost": 2.1987580839115988
+    },
+    {
+     "seed": 140021,
+     "ok": true,
+     "checks": 120,
+     "iterations": 43,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140022,
+     "ok": true,
+     "checks": 44,
+     "iterations": 6,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140023,
+     "ok": true,
+     "checks": 98,
+     "iterations": 40,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140024,
+     "ok": true,
+     "checks": 74,
+     "iterations": 17,
+     "vertices": 3,
+     "cost": 2.7880841331230712
+    },
+    {
+     "seed": 140025,
+     "ok": true,
+     "checks": 69,
+     "iterations": 15,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140026,
+     "ok": true,
+     "checks": 50,
+     "iterations": 12,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140027,
+     "ok": true,
+     "checks": 74,
+     "iterations": 21,
+     "vertices": 3,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140028,
+     "ok": true,
+     "checks": 43,
+     "iterations": 5,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140029,
+     "ok": true,
+     "checks": 47,
+     "iterations": 9,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140030,
+     "ok": true,
+     "checks": 50,
+     "iterations": 12,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140031,
+     "ok": true,
+     "checks": 60,
+     "iterations": 8,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140032,
+     "ok": true,
+     "checks": 196,
+     "iterations": 28,
+     "vertices": 4,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140033,
+     "ok": true,
+     "checks": 67,
+     "iterations": 19,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140034,
+     "ok": true,
+     "checks": 51,
+     "iterations": 13,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140035,
+     "ok": true,
+     "checks": 64,
+     "iterations": 26,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140036,
+     "ok": true,
+     "checks": 66,
+     "iterations": 28,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140037,
+     "ok": true,
+     "checks": 59,
+     "iterations": 12,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140038,
+     "ok": true,
+     "checks": 42,
+     "iterations": 4,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140039,
+     "ok": true,
+     "checks": 89,
+     "iterations": 26,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    }
+   ]
+  },
+  {
+   "label": "RRT E1 p_bias=0.2",
+   "planner": {
+    "name": "rrt",
+    "extend": "E1",
+    "p_bias": 0.2,
+    "eta": 0.5,
+    "stop": "goal",
+    "max_checks": 400000
+   },
+   "runs": [
+    {
+     "seed": 140000,
+     "ok": true,
+     "checks": 42,
+     "iterations": 4,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140001,
+     "ok": true,
+     "checks": 42,
+     "iterations": 4,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140002,
+     "ok": true,
+     "checks": 42,
+     "iterations": 4,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140003,
+     "ok": true,
+     "checks": 39,
+     "iterations": 1,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140004,
+     "ok": true,
+     "checks": 41,
+     "iterations": 3,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140005,
+     "ok": true,
+     "checks": 39,
+     "iterations": 1,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140006,
+     "ok": true,
+     "checks": 42,
+     "iterations": 4,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140007,
+     "ok": true,
+     "checks": 43,
+     "iterations": 5,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140008,
+     "ok": true,
+     "checks": 43,
+     "iterations": 5,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140009,
+     "ok": true,
+     "checks": 39,
+     "iterations": 1,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140010,
+     "ok": true,
+     "checks": 41,
+     "iterations": 3,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140011,
+     "ok": true,
+     "checks": 40,
+     "iterations": 2,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140012,
+     "ok": true,
+     "checks": 67,
+     "iterations": 19,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140013,
+     "ok": true,
+     "checks": 39,
+     "iterations": 1,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140014,
+     "ok": true,
+     "checks": 44,
+     "iterations": 6,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140015,
+     "ok": true,
+     "checks": 40,
+     "iterations": 2,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140016,
+     "ok": true,
+     "checks": 51,
+     "iterations": 13,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140017,
+     "ok": true,
+     "checks": 45,
+     "iterations": 7,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140018,
+     "ok": true,
+     "checks": 39,
+     "iterations": 1,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140019,
+     "ok": true,
+     "checks": 41,
+     "iterations": 3,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140020,
+     "ok": true,
+     "checks": 44,
+     "iterations": 6,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140021,
+     "ok": true,
+     "checks": 84,
+     "iterations": 15,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140022,
+     "ok": true,
+     "checks": 41,
+     "iterations": 3,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140023,
+     "ok": true,
+     "checks": 43,
+     "iterations": 5,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140024,
+     "ok": true,
+     "checks": 63,
+     "iterations": 6,
+     "vertices": 3,
+     "cost": 2.7880841331230712
+    },
+    {
+     "seed": 140025,
+     "ok": true,
+     "checks": 42,
+     "iterations": 4,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140026,
+     "ok": true,
+     "checks": 39,
+     "iterations": 1,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140027,
+     "ok": true,
+     "checks": 74,
+     "iterations": 21,
+     "vertices": 3,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140028,
+     "ok": true,
+     "checks": 40,
+     "iterations": 2,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140029,
+     "ok": true,
+     "checks": 47,
+     "iterations": 9,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140030,
+     "ok": true,
+     "checks": 50,
+     "iterations": 12,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140031,
+     "ok": true,
+     "checks": 60,
+     "iterations": 8,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140032,
+     "ok": true,
+     "checks": 40,
+     "iterations": 2,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140033,
+     "ok": true,
+     "checks": 67,
+     "iterations": 19,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140034,
+     "ok": true,
+     "checks": 43,
+     "iterations": 5,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140035,
+     "ok": true,
+     "checks": 42,
+     "iterations": 4,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140036,
+     "ok": true,
+     "checks": 39,
+     "iterations": 1,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140037,
+     "ok": true,
+     "checks": 39,
+     "iterations": 1,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140038,
+     "ok": true,
+     "checks": 42,
+     "iterations": 4,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    },
+    {
+     "seed": 140039,
+     "ok": true,
+     "checks": 39,
+     "iterations": 1,
+     "vertices": 2,
+     "cost": 1.8515939079614623
+    }
+   ]
+  }
+ ],
+ "name": "Ex3_boundary",
+ "problems": [],
+ "timing": {
+  "wall_seconds": 0.5,
+  "cpu_seconds": 0.1,
+  "jobs": 14
+ }
+}
