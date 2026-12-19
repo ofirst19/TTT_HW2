@@ -16,51 +16,39 @@
 # check_submission.py checks this file; a zip that fails it is not graded (0 points).
 
 # Ex1, step 1 (the bound for your width w): L, rho, m, sigma, and n90
-Ex1.L: - 0.5
-Ex1.rho: - 0.04
-Ex1.m: - 25
-Ex1.sigma: - 1.2427186
-Ex1.n90: - 2777
+Ex1.L: 0.5
+Ex1.rho: 0.04
+Ex1.m: 25
+Ex1.sigma: 1.24271861297
+Ex1.n90: 2777
 # Ex1, step 2: where you expect the curve to cross 0.9, and why (one sentence)
-Ex1.prediction: - I expect the success rate to reach 90% before n90, since the theoretical bound is conservative and requires more samples than the PRM typically needs in practice.
+Ex1.prediction: I expect the success rate to reach 90% before n90, since the theoretical bound is conservative and requires more samples than the PRM typically needs in practice.
 # Ex1, step 4: which steps of the proof cost the most samples, and why
-Ex1.mechanism: - The theoretical bound is conservative because it assumes we need at least one sample in each of the 25 balls of radius ρ/2.
-                This guarantees that consecutive samples can be connected with r = 3ρ/2, but PRM can still find a path even if some balls are empty.
-                Also, the union bound makes the failure probability larger than it actually is.
-                That's why we reached 90% success with much fewer samples than n90.
+Ex1.mechanism: The proof requires a sample in each of m = 25 balls of radius ρ/2, each covering only a small fraction of the free space. This guarantees that consecutive samples can connect at r = 3ρ/2, but PRM can find a different chain at the same radius even if some balls are empty. The union bound sums the 25 empty-ball probability bounds, so it counts outcomes with several empty balls more than once. Requiring every ball to be occupied and bounding failure this way both raise the sample count needed for the guarantee.
 # Ex1, step 5: the variant with s and g moved
-Ex1.question: - L increases from 0.5 to 0.9, so m increases from 25 to 45.
-                Since the corridor and free space stay the same, rho and sigma do not change.
-                The theoretical n90 increases from 2777 to 3073 (about 10.7%).
-                I expect the empirical n90 to increase but not by much, since the path is longer, but the narrow corridor is still the main difficulty and its width hasn't changed.
+Ex1.question: L increases from 0.5 to 0.9, so m increases from 25 to 45. Since the corridor width and free area stay the same, ρ and σ do not change. The theoretical n90 increases from 2777 to 3073, up 296 (about 10.7%). I expect the empirical crossing to rise only slightly because the extra distance lies in open space and the same narrow corridor remains the main difficulty.
 
 # Ex2, step 1: how each of the two curves changes as n grows, and why (one sentence per plot)
-Ex2.prediction: - Plot 1 – Success rate: As n increases, I expect the success rate to get closer to 0 for gamma values below the critical value, and closer to 1 for values above it, as predicted by the theorem.
-                  Plot 2 – Largest connected component: As n increases, I expect the curves to remain relatively close to each other, because the expected number of neighbors depends on gamma rather than n.
+Ex2.prediction: Plot 1 – Success rate: As n increases, I expect the success rate to get closer to 0 for gamma values below the critical value, and closer to 1 for values above it, as predicted by the theorem. Plot 2 – Largest connected component: As n increases, I expect the curves to remain relatively close to each other, because the expected number of neighbors depends on gamma rather than n.
 # Ex2, step 3: gamma-hat (d = 2), and the expected number of neighbours at gamma-hat
-Ex2.gamma_hat: - 1.196
-Ex2.degree: - 4.49
+Ex2.gamma_hat: 1.196
+Ex2.degree: 4.49
 # Ex2, step 4: how the curves of each plot differ, and how the two plots are related
-Ex2.mechanism: - In the success rate plot, the transition from failure to success becomes sharper as n increases, and the curves approach a critical gamma around 1.2.
-                In the largest component plot, the three curves are much closer to each other and change more smoothly, since the expected number of neighbors depends on gamma rather than n.
-                For small gamma, the roadmap has many small connected components, while increasing gamma allows them to join into a large component.
-                This explains the connection between the plots: as the largest component grows, the start and goal become more likely to belong to the same component, causing the success rate to increase.
+Ex2.mechanism: At fixed γ, the radius γ/√n gives about πγ² neighbors per sample, which helps explain why the largest component's share stays similar across the three sample counts. As γ increases, small components merge and a large one emerges, although any component accessible from both endpoints suffices for success. With larger n, shorter edges make it harder for small components to span the gap, while the radius (ln n)/√n gives each endpoint π(ln n)² nearby samples on average. These extra connections make it easier for both endpoints to reach a spanning component when one exists, helping explain the sharper success transition near γ = 1.2.
 
 # Ex2, step 5 (a) and (c): your guess for d = 3, and the comparison with your run
-Ex2.question: - (a): Assuming the expected number of neighbors at the threshold is the same in both dimensions, we get (4/3)*pi*gamma_3^3 = pi*gamma_2^2. Therefore, gamma_3 = (3*gamma_2^2/4)^(1/3) = 1.024.
-                (c): The measured gamma in 3D is 0.876, which is lower than our predicted value of 1.024.
-                This means the expected number of neighbors at the threshold is not the same in both dimensions: we got about 2.82 in 3D compared to 4.49 in 2D.
+Ex2.question: (a): Assuming the expected number of neighbors at the threshold is the same in both dimensions, we get (4/3)*pi*gamma_3^3 = pi*gamma_2^2. Therefore, gamma_3 = (3*gamma_2^2/4)^(1/3) = 1.024. (c): The measured γ̂ in 3D is 0.876, below our prediction of 1.024. At the measured thresholds, a sample has fewer expected neighbors in 3D, about 2.82 compared with 4.49 in 2D.
 
 # Ex3, step 1: for each extend rule, more or fewer checks with p_bias = 0.2, and why
-Ex3.prediction: -
+Ex3.prediction: With E1 I expect more configuration checks at 0.20 than at 0.05 because a blocked goal attempt checks a long edge without growing the tree. With E2 I expect fewer checks at 0.20 because a short legal step toward the goal can add a useful vertex even when the whole edge is blocked.
 # Ex3, step 3: why E1 with p_bias = 0.2 needs more checks on your query
-Ex3.mechanism: -
+Ex3.mechanism: On a goal draw, E1 finds the vertex closest to q_g and tests the entire straight edge from that vertex to q_g in joint space. If the edge is blocked, E1 counts checks up to the first collision and adds no vertex, so another goal draw from the same vertex repeats the failure. Once the nearest vertex has a clear edge to q_g, a goal draw adds the goal and ends the run. On our query, raising the bias to 0.20 replaces uniform exploration with enough failed attempts to outweigh the shorter wait for that final goal draw.
 # Ex3, step 4: the wider gap
-Ex3.question: -
+Ex3.question: I expect the gap to shrink, though I doubt that 0.20 would need fewer checks than 0.05. Widening the opening to [110, 190] lets more configurations see q_g, but on the direct move from the start the arm tip still hits the wall near (206.5, 82.2). Until the nearest vertex can reach q_g, repeated blocked attempts can still cost more than the shorter wait for a goal draw afterwards.
 
 # Ex4, step 1: why you expect each curve to have its shape (one sentence)
-Ex4.prediction: -
+Ex4.prediction: RRT's median best cost should drop at first and then level off above the optimum because new goal vertices inherit the detours of fixed branches. RRT* should keep approaching the optimum as denser samples offer cheaper parents and rewiring shortens paths through existing vertices.
 # Ex4, step 3: why RRT stays above c* while RRT* keeps falling
-Ex4.mechanism: -
+Ex4.mechanism: RRT fixes each vertex's parent at insertion, so an early detour persists in every path through that branch. A new goal vertex can yield a cheaper solution, but it cannot shorten a path already in the tree. RRT* compares the extension parent with nearby vertices that have a valid edge to the new vertex, minimizing the parent's cost-to-come plus the edge length. It then rewires existing neighbors that can be reached more cheaply through the new vertex and passes each cost reduction to all descendants, so even an existing goal vertex can acquire a cheaper path.
 # Ex4, step 4: the radius condition, the infimum of gamma', and the radius at |V| = 20,000
-Ex4.question: -
+Ex4.question: With d = 2, free area 1 − 0.2×0.7 = 0.86, ζ₂ = π and c* = 0.6√2 + 0.2 − 0.02 (to the goal disc), the theorem requires γ′ ≥ F = (2+θ)[0.86(1+ε/4)c*/(3θ(1−μ)π)]^(1/3) for some 0 < θ < 1/4 and 0 < μ, ε < 1. F increases with μ and ε and decreases with θ because d(ln F)/dθ = 1/(2+θ) − 1/(3θ) < 0. As θ approaches 1/4 from below and μ and ε approach 0 from above, F approaches its unattained infimum 2.25[0.86c*/(0.75π)]^(1/3) ≈ 1.623118953, so only values strictly above this infimum, including 1.65, meet the sufficient condition. At |V| = 20000 vertices, r = 1.65(ln(20000)/20000)^(1/3) ≈ 0.130538 and the effective radius is min(r, 0.05) = 0.05.

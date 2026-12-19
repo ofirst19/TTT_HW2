@@ -1,4 +1,4 @@
-% HW2 report template (236767, Winter 2026-27): Sampling-based Motion Planning (kit 1.0).
+% HW2 report template (236767, Winter 2026-27): Sampling-based Motion Planning (kit 1.1).
 % The report is in English and typed in LaTeX with this template. It holds, in this order:
 % the AI-use box, and one section per exercise, Ex1 to Ex4, with the prediction sketch the
 % exercise asks for (a photo of a hand sketch is fine) and the figures that plots.py draws.
@@ -7,7 +7,7 @@
 % Figures: run, in the kit folder,
 %   python HW2.py --ids ID1 ID2       (runs specs/ and writes results.json)
 %   python plots.py                   (writes figs/Ex1.pdf, Ex2_d2.pdf, Ex2_d3.pdf, Ex3.pdf, Ex4.pdf)
-% Sketches: put your photos or drawings in sketches/ as Ex1.jpg (or .png or .pdf), Ex2.jpg, Ex4.jpg.
+% Sketches: put your photos or drawings in sketches/ as EX1.jpg (or .png or .pdf), EX2.jpg, Ex4.jpg.
 % \kitfig{name} and \sketch{name} include the file when it exists, and otherwise print a box
 % that says how to make it.
 \documentclass[11pt]{article}
@@ -20,72 +20,76 @@
 
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0.4ex plus 0.3ex}
-\newcommand{\code}[1]{\texttt{#1}}
-\newcommand{\missing}[2]{\fbox{\parbox{0.9\linewidth}{\raggedright\footnotesize\texttt{#1} not found; #2}}}
-% \kitfig{Ex1}: figs/Ex1.pdf (or .png) of plots.py
-\newcommand{\kitfig}[1]{%
-  \IfFileExists{figs/#1.pdf}{\includegraphics[width=\linewidth,height=7cm,keepaspectratio]{figs/#1.pdf}}{%
-  \IfFileExists{figs/#1.png}{\includegraphics[width=\linewidth,height=7cm,keepaspectratio]{figs/#1.png}}{%
-  \missing{figs/#1.pdf}{make it with \texttt{python plots.py}}}}}
-% \sketch{Ex1}: sketches/Ex1.jpg, .png or .pdf
-\newcommand{\sketch}[1]{%
-  \IfFileExists{sketches/#1.jpg}{\includegraphics[width=0.6\linewidth,height=6cm,keepaspectratio]{sketches/#1.jpg}}{%
-  \IfFileExists{sketches/#1.png}{\includegraphics[width=0.6\linewidth,height=6cm,keepaspectratio]{sketches/#1.png}}{%
-  \IfFileExists{sketches/#1.pdf}{\includegraphics[width=0.6\linewidth,height=6cm,keepaspectratio]{sketches/#1.pdf}}{%
-  \missing{sketches/#1.jpg}{put the photo of your prediction sketch there}}}}}
+\newcommand{\missing}[2]{\fbox{\parbox[c][#2][c]{0.95\linewidth}{\centering\texttt{#1} pending}}}
+\newcommand{\kitfig}[2][7cm]{%
+  \par{\centering
+  \IfFileExists{figs/#2.pdf}{\includegraphics[width=\linewidth,height=#1,keepaspectratio]{figs/#2.pdf}}{%
+  \IfFileExists{figs/#2.png}{\includegraphics[width=\linewidth,height=#1,keepaspectratio]{figs/#2.png}}{%
+  \missing{figs/#2.pdf}{#1}}}\par}}
+\newcommand{\sketch}[2][6cm]{%
+  \par{\centering
+  \IfFileExists{sketches/#2.jpg}{\includegraphics[width=\linewidth,height=#1,keepaspectratio]{sketches/#2.jpg}}{%
+  \IfFileExists{sketches/#2.png}{\includegraphics[width=\linewidth,height=#1,keepaspectratio]{sketches/#2.png}}{%
+  \IfFileExists{sketches/#2.pdf}{\includegraphics[width=\linewidth,height=#1,keepaspectratio]{sketches/#2.pdf}}{%
+  \missing{sketches/#2}{#1}}}}\par}}
 
 \title{HW2: Sampling-based Motion Planning}
-\author{ID1, ID2}   % your IDs (no names)
+% Two IDs on one line, separated by a space. This file is private and ignored by Git.
+\IfFileExists{.venv/ids.txt}{\author{\input{.venv/ids.txt}}}{\author{Draft}}
 \date{}
 
 \begin{document}
 \maketitle
 
 \begin{center}
-\fbox{\begin{minipage}{0.9\textwidth}
-\textbf{AI-use box} (at most five lines):
-(i)~the tools you used: \ldots;
-(ii)~the items you used them on: \ldots;
-(iii)~one thing a tool got wrong that you caught (or ``none found''): \ldots
+\setlength{\fboxsep}{7pt}
+\fbox{\begin{minipage}{0.91\textwidth}
+\small\raggedright
+\textbf{AI use.} We used ChatGPT throughout the assignment to deepen our understanding of the lecture material, clarify the requirements of each question, and connect the theoretical concepts to our experimental work and analysis. In particular, it helped us explore goal biasing and asymptotic optimality.
 \end{minipage}}
 \end{center}
 
 \section*{Ex1. The narrow-passage bound against reality}
-Corridor width $w = \ldots$ (\code{gen\_hw2.py}).
+Our corridor has width $w=0.080$.
 
-\textbf{Prediction sketch (step 2).} Drawn before any run.
+\medskip
+\textbf{Prediction (step 2).} Success rate versus sample count on a logarithmic scale.
+\sketch{EX1}
 
-\sketch{Ex1}
-
-\textbf{Figure (steps 3 and 6).}
-
+\medskip
+\textbf{Experiment (steps 3 and 6).} The triangle marks the run with the smaller radius.
 \kitfig{Ex1}
 
+\newpage
 \section*{Ex2. The critical connection radius}
-\textbf{Prediction sketches (step 1), (a) success rate and (b) largest-component share.} Drawn before any run.
+\textbf{Prediction (step 1).} The sketch shows the largest component's share on the left
+and the success rate on the right. The experimental plots reverse this order.
+\sketch[6.5cm]{EX2}
 
-\sketch{Ex2}
-
-\textbf{Figures (step 2, $d = 2$; step 5, $d = 3$).}
-
+\bigskip
+\textbf{Unit square (step 2).} $d=2$
 \kitfig{Ex2_d2}
 
+\bigskip
+\textbf{Unit cube (step 5).} $d=3$
 \kitfig{Ex2_d3}
 
+\newpage
 \section*{Ex3. Goal bias under the two extend rules}
-Goal configuration $q_g = (\ldots)$ (\code{gen\_hw2.py}). Your map of step 5 in one sentence: \ldots
+Goal configuration $q_g = (0.33,\,0.17,\,0.47,\,1.45)$ radians (query 2).
+
+\textbf{Step 5.} We removed the right wall and the part of the bottom wall to the right of the opening, leaving the other three rectangles in place so that the direct edge from $q_s$ to $q_g$ is clear.
 
 \textbf{Figure (steps 2 and 5).}
 
-\kitfig{Ex3}
+\kitfig[6cm]{Ex3}
 
-\section*{Ex4. RRT is not asymptotically optimal; RRT* is}
-\textbf{Prediction sketch (step 1).} Drawn before any run.
+\section*{Ex4. RRT and RRT* under a fixed iteration budget}
+\textbf{Prediction (step 1).} Median cost relative to the optimum.
+\sketch[5.6cm]{Ex4}
 
-\sketch{Ex4}
-
-\textbf{Figure (steps 2 and 5).}
-
-\kitfig{Ex4}
+\medskip
+\textbf{Experiment (steps 2 and 5).} The RRT and RRT* ($k=1$) curves overlap in both panels.
+\kitfig[6.6cm]{Ex4}
 
 \end{document}

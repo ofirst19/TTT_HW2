@@ -1,0 +1,23 @@
+{
+ "_help": "Ex4, step 2. Copy this file to specs/Ex4.json and use the assigned values. The other fields are fixed by the exercise.",
+ "exercise": "Ex4",
+ "part": "main",
+ "robot": "dot2",
+ "obstacles": [[0.4, 0.6, 0.15, 0.85]],
+ "start": [0.1, 0.45],
+ "goal": [0.9, 0.45],
+ "goal_radius": 0.02,
+ "planners": [
+  {"name": "rrt", "extend": "E2", "eta": 0.05, "p_bias": 0.05, "stop": "iterations",
+   "iterations": 20000,
+   "checkpoints": [500, 1000, 2000, 5000, 10000, 20000],
+   "_checkpoints": "the iteration counts at which the best cost is recorded, increasing"},
+  {"name": "rrtstar", "extend": "E2", "eta": 0.05, "p_bias": 0.05, "stop": "iterations",
+   "iterations": 20000,
+   "checkpoints": [500, 1000, 2000, 5000, 10000, 20000],
+   "gamma_prime": 1.65,
+   "k": null,
+   "_k": "null: the vertices within min{r(|V|), eta}; an integer k: the k nearest vertices"}
+ ],
+ "seeds": {"offset": 140000, "count": 20}
+}
